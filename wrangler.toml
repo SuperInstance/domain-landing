@@ -1,0 +1,8 @@
+name = "domain-landing"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+# Routes config is set via KV or env vars.
+# To customize: set DOMAIN_CONFIG env var as JSON, or use /admin to configure.
+[observability]
+enabled = true
